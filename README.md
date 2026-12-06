@@ -18,7 +18,7 @@ Desarrollo **APIs sólidas en Django REST**, adapto arquitecturas para **VPS con
 - 🔭 Actualmente trabajando en **[HulyPg](https://github.com/Levisama/HulyPg)** — Huly adaptado para VPS con PostgreSQL
 - 🌱 Explorando **Rust** y **Vala/GTK** para herramientas nativas de escritorio Linux
 - 🤝 Abierto a **freelance** y colaboraciones **open source**
-- 📅 En GitHub desde **2024** · **3** repositorios públicos
+- 📅 En GitHub desde **2024** · **4** repositorios públicos
 
 ---
 
@@ -85,15 +85,15 @@ Gestor de tareas potenciado con **IA** para priorizar flujos de trabajo y organi
 </td>
 <td width="33%" valign="top">
 
-### ⚙️ Levisama
-![Config](https://img.shields.io/badge/Config-00433E?style=flat-square)
-![main](https://img.shields.io/badge/branch-main-9B4500?style=flat-square)
+### 🎧 Lyra Desktop
+![Vala](https://img.shields.io/badge/Vala_·_GTK-6B4F9E?style=flat-square&logo=gnome&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-Repositorio raíz de perfil en GitHub con configuración personal, notas técnicas y punto de entrada a mis proyectos.
+Aplicación nativa de **escritorio Linux** construida con **Vala y GTK**, pensada como cliente ligero e integrado con el ecosistema GLib.
 
-`github-config` · `main`
+`Vala` · `GTK` · `Linux`
 
-[**Ver repositorio →**](https://github.com/Levisama/Levisama)
+[**Ver repositorio →**](https://github.com/Levisama/Lyra-Desktop)
 
 </td>
 </tr>
@@ -160,7 +160,7 @@ I build reliable **Django REST APIs**, adapt architectures for **VPS deployments
 - 🔭 Currently working on **[HulyPg](https://github.com/Levisama/HulyPg)** — Huly adapted for VPS with PostgreSQL
 - 🌱 Exploring **Rust** and **Vala/GTK** for native Linux desktop tooling
 - 🤝 Open to **freelance** work and **open source** collaborations
-- 📅 On GitHub since **2024** · **3** public repositories
+- 📅 On GitHub since **2024** · **4** public repositories
 
 **Stack:** Python · Rust · C · Java · Vala · Django REST · PostgreSQL · JavaScript · Linux VPS · GTK/GLib · DIY Electronics
 
@@ -170,7 +170,7 @@ I build reliable **Django REST APIs**, adapt architectures for **VPS deployments
 |---|---|---|
 | [**HulyPg**](https://github.com/Levisama/HulyPg) | Huly adaptation for VPS servers using PostgreSQL and microservice consolidation to optimize memory and deployment. | `PostgreSQL` `VPS` `Fork` |
 | [**Task-Tracker**](https://github.com/Levisama/Task-Tracker) | AI-powered task manager to prioritize workflows and organize technical deliverables. | `JavaScript` `AI` `CLI` |
-| [**Levisama**](https://github.com/Levisama/Levisama) | Root GitHub profile repository with personal config, technical notes, and entry point to my work. | `github-config` |
+| [**Lyra Desktop**](https://github.com/Levisama/Lyra-Desktop) | Native Linux desktop application built with Vala and GTK, designed as a lightweight client integrated with the GLib ecosystem. | `Vala` `GTK` `Linux` |
 
 **Services:** Backend & Django REST · VPS & Troubleshooting · DIY Electronics & Maker
 

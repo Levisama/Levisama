@@ -4,7 +4,6 @@
 
 **`@Levisama`** · Maker · Backend & DIY Electronics · Django REST · Troubleshooting
 
-[![Freelance](https://img.shields.io/badge/Disponible-freelance%20%26%20open%20source-9B4500?style=for-the-badge&labelColor=FFDBCA&logo=statuspage&logoColor=9B4500)](#)
 [![GitHub](https://img.shields.io/badge/GitHub-Levisama-00433E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Levisama)
 [![Profile views](https://komarev.com/ghpvc/?username=Levisama&style=for-the-badge&color=00433E&label=VISITAS)](https://github.com/Levisama)
 
